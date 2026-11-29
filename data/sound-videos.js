@@ -885,6 +885,11 @@ globalThis.SWITCHDECK_SOUND_VIDEOS={
   "title": "HMX's BEST tactile to date | HMX Firecracker switch sound test and review",
   "creator": "The Switch Journal"
  },
+ "hmxmacchiatov2": {
+  "video": "laiBBKCA8QA",
+  "title": "HMX Macchiato V2 Review: Near-Full Travel Clack Perfection",
+  "creator": "shylocutus"
+ },
  "hmxquantum": {
   "video": "N5gTUZnm5yw",
   "title": "+84 Classic TKL / HMX Quantum Sound Test",
