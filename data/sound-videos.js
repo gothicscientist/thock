@@ -83,6 +83,11 @@ globalThis.SWITCHDECK_SOUND_VIDEOS={
   "title": "The anti-Falcon | Cherry MX Petal tactile switch sound test and review",
   "creator": "The Switch Journal"
  },
+ "cherryrgbcherry": {
+  "video": "W6_uiDCLphU",
+  "title": "CHERRY MX BOARD 3.0S RGB Review - MX RED Switch | Samuel Tan",
+  "creator": "Samuel Tan "
+ },
  "dangkeebsblueberrymilk": {
   "video": "J3lfzmVnvvw",
   "title": "Neo65 + CF Plate + DK Blueberry Milk #soundtest #typingtest #asmr #keyboards #typing #dangkeebs",
@@ -399,6 +404,11 @@ globalThis.SWITCHDECK_SOUND_VIDEOS={
   "video": "vBcGNMNLvwM",
   "title": "INK + POM Hybrid?? | Gateron CJ Switch Overview + Typing Sound Test",
   "creator": "Jaeyou Park"
+ },
+ "gateroncm": {
+  "video": "XqiS48IAHpo",
+  "title": "W1-AT with Gateron CM switches, CF plate, 80A tadpoles sound test",
+  "creator": "en_tr0P"
  },
  "gaterondualraillunarprobe": {
   "video": "qNandH-_9pc",
@@ -855,6 +865,11 @@ globalThis.SWITCHDECK_SOUND_VIDEOS={
   "title": "7V | HG Haimu x Geon Black | SW Knight Stab | Sound Test",
   "creator": "PlsNoRattle"
  },
+ "haimuxgeonhgclear": {
+  "video": "mUY5OrOn51I",
+  "title": "FancyTech Origin 65A With Haimu x Geon Clear (HG Clear) Typing",
+  "creator": "초연"
+ },
  "haimuxgeonhgredsilent": {
   "video": "2R2zwMaiXtY",
   "title": "QK60 (Alu Plate) with Haimu x Geon HG Red Silent Linears Sound Test",
@@ -1262,6 +1277,11 @@ globalThis.SWITCHDECK_SOUND_VIDEOS={
   "title": "Little Denny Doo Dinkins 30%, CF plate, CIY Red Lotus + Cherry HG bottoms (typing sounds)",
   "creator": "PeppyTouch"
  },
+ "kprepublicduhuklumiamatchav4lumiamatcha": {
+  "video": "9k7JbSk8_8c",
+  "title": "Duhuk Lumia Matcha V4 / Relaxed Typing",
+  "creator": "Keeb Taro"
+ },
  "kprepublicduhukqk01": {
   "video": "fMZUfZGPlJU",
   "title": "Akko 3098B (Duhuk QK01 switches, KPRepublic Dark Blue Gradient PBT Keycaps) Sound Test",
@@ -1280,6 +1300,11 @@ globalThis.SWITCHDECK_SOUND_VIDEOS={
   "video": "2HrQuiPrOS0",
   "title": "Revo x JWICK ChaZhu Light-tactile switch sample review",
   "creator": "KP republic"
+ },
+ "kprepublicknckeysgreenjacketgreenjacket": {
+  "video": "mgJPgowPJzM",
+  "title": "Freebird TKL - KNCKeys Green Jacket 1.5 Linears Sound Test",
+  "creator": "Merkeebs"
  },
  "kprepublickttkangwhitev3": {
   "video": "ipk9viGP184",
@@ -1546,6 +1571,11 @@ globalThis.SWITCHDECK_SOUND_VIDEOS={
   "video": "mKHemKbOiV8",
   "title": "WS Aurora Clear Switch Sound Test (Stock) - ai03 Vega",
   "creator": "steam piano"
+ },
+ "wuquewsbiglucky": {
+  "video": "YjiTrasXF7c",
+  "title": "Wuque Studio BigLucky Tactile in WS Freya Ultra No Foam Steel Plate #review #keyboard #asmr",
+  "creator": "MikeyTechs"
  },
  "wuquewsheavy": {
   "video": "7sEJv4g5ZZk",
