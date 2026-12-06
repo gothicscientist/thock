@@ -816,6 +816,11 @@ globalThis.SWITCHDECK_SOUND_VIDEOS={
   "title": "Geon Raw 60g Sound Test with Wooting80 HE",
   "creator": "Skehla"
  },
+ "geonrawzero": {
+  "video": "psFXDkFY_HQ",
+  "title": "Geon Raw Zero - A bit Sticky, but Full Sound Switch",
+  "creator": "Keebpedia"
+ },
  "geonstrikehe": {
   "video": "JLRQYqyioMk",
   "title": "Geon Strike Clicky HE sound test",
