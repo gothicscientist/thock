@@ -247,6 +247,11 @@ globalThis.SWITCHDECK_SOUND_VIDEOS={
   "title": "Creamy Jade Switch Sounds Great In Magnetic",
   "creator": "Epomaker Keyboard"
  },
+ "epomakercreamyjadev2": {
+  "video": "ahkjrJDMMxI",
+  "title": "EPOMAKER Creamy Jade V2 – Typing Sound Test | AULA F75",
+  "creator": "Presskey"
+ },
  "epomakercrystaltactilesilent": {
   "video": "ui0dglP-uhY",
   "title": "Sssssweet | Epomaker Crystal silent tactile switch sound test review",
@@ -280,6 +285,11 @@ globalThis.SWITCHDECK_SOUND_VIDEOS={
   "video": "ObsKwyUmfjk",
   "title": "Best Tactile Switch of 2026? Stomp Tactiles by Epomaker! (Full Review)",
   "creator": "Rx003"
+ },
+ "epomakerwhisper": {
+  "video": "41kfz85a3D0",
+  "title": "Epomaker Whisper Linear Switch Sound Test | Deep & Creamy Thock",
+  "creator": "Click and Thock"
  },
  "epomakerwisteriaepomakerwisterialinear": {
   "video": "xhs9PuWwUcM",
@@ -500,6 +510,11 @@ globalThis.SWITCHDECK_SOUND_VIDEOS={
   "video": "NuZ6QMexiGs",
   "title": "Gateron Magnetic Jade Attraction Sound Test",
   "creator": "papacharlie games "
+ },
+ "gateronmagneticjadeattractionhe": {
+  "video": "bHPVbPTXaA0",
+  "title": "Gateron Magnetic Jade Attraction HE Sound Test!",
+  "creator": "Click and Thock"
  },
  "gateronmagneticjadeemerald": {
   "video": "WRpNzpgnLnY",
@@ -1133,6 +1148,11 @@ globalThis.SWITCHDECK_SOUND_VIDEOS={
   "title": "Full POM, no scratch! FLCMMK Ice Mint Linears Review!",
   "creator": "Maker Mods"
  },
+ "kailhfolklorewow": {
+  "video": "l27oG2CX3cU",
+  "title": "Kailh Folklore Wow Linear Switches | Sound Test",
+  "creator": "Divinikey"
+ },
  "kailhheavykailhheavyburntorange": {
   "video": "ClQmsujTLe0",
   "title": "The Ultimate KAILH BOX BURNT ORANGE Sound Test | Tactile BOX Heavy!",
@@ -1360,6 +1380,11 @@ globalThis.SWITCHDECK_SOUND_VIDEOS={
   "video": "nnRa7OGj72c",
   "title": "LEOBOG Reaper Sound Test | Cheap, Smooth and Creamy Linear Switch!",
   "creator": "Click and Thock"
+ },
+ "lichicxtaropureesilent": {
+  "video": "o5htUN3Pl7I",
+  "title": "Lichicx Taro Puree Silent Tactile Switches | Sound Test",
+  "creator": "Divinikey"
  },
  "lichicxyogurtsilent": {
   "video": "W-PwPWaiXcQ",
