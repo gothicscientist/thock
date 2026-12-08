@@ -1028,6 +1028,11 @@ globalThis.SWITCHDECK_SOUND_VIDEOS={
   "title": "Sound Test- Aula F87 Pro V1 - Huano Sakura V2 switches with Akko Rosewood on the Spacebar.",
   "creator": "aymonc"
  },
+ "jwkjwickblackt1": {
+  "video": "1CmKBrb-_vM",
+  "title": "Sound Jwick t1 black",
+  "creator": "dimashieron"
+ },
  "jwkjwickred": {
   "video": "IYWvb6eJQXc",
   "title": "JWK / Jwick Red on FL CMMK MK870 Typing Test",
@@ -1077,6 +1082,11 @@ globalThis.SWITCHDECK_SOUND_VIDEOS={
   "video": "pfAM8BdAJpI",
   "title": "Kailh BOX Heavy Pale Blue - Mechanical Switch Sound Test",
   "creator": "Skurtbert"
+ },
+ "kailhboxjadeboxnavy": {
+  "video": "27TVvoqeQmo",
+  "title": "Kailh Box Navy and Jade Switches Sound Test",
+  "creator": "Matt Joseph"
  },
  "kailhboxmidnightjade": {
   "video": "g37Hx__G8QE",
@@ -1380,6 +1390,11 @@ globalThis.SWITCHDECK_SOUND_VIDEOS={
   "video": "nnRa7OGj72c",
   "title": "LEOBOG Reaper Sound Test | Cheap, Smooth and Creamy Linear Switch!",
   "creator": "Click and Thock"
+ },
+ "lichicxorangesilentlight": {
+  "video": "N_Q1z4mHhT8",
+  "title": "Lichicx Orange Silent Light Tactile Switches | Sound Test",
+  "creator": "Divinikey"
  },
  "lichicxtaropureesilent": {
   "video": "o5htUN3Pl7I",
