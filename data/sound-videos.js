@@ -1098,6 +1098,11 @@ globalThis.SWITCHDECK_SOUND_VIDEOS={
   "title": "Kailh Box RED BEAN PUDDING // Sound Test & Review",
   "creator": "KeebNews"
  },
+ "kailhboxredpro": {
+  "video": "-9maW3xP1X4",
+  "title": "Anne Pro 2 Sound Test (Kailh Box Red)",
+  "creator": "Keyboard Club"
+ },
  "kailhboxsilentpinkkailhboxsilentbrown": {
   "video": "BG4aG5-I4wM",
   "title": "Tofu with stock Kailh BOX Silent Pink Kailh BOX Silent Brown Typing Sounds",
