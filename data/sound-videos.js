@@ -1560,6 +1560,11 @@ globalThis.SWITCHDECK_SOUND_VIDEOS={
   "title": "WEKT XCJZ Green Mustard Plus Linear Switches | Sound Test",
   "creator": "Divinikey"
  },
+ "wingtreeamiya": {
+  "video": "FdjQEFVZER8",
+  "title": "Wingtree Amiya: Light Actuation, Big Bump | Sound Test on Neo65 CU",
+  "creator": "Groke"
+ },
  "wingtreebm11": {
   "video": "_tgzYrk-pco",
   "title": "Wingtree BM-11 Tactile Switch Sound Test"
