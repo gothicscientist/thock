@@ -1,24 +1,24 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T02:31:48.703Z",
+  "generatedAt": "2026-12-13T01:13:46.931Z",
   "listingCount": 9666,
-  "inStockCount": 4808,
-  "builderSwitchCount": 2084,
+  "inStockCount": 4806,
+  "builderSwitchCount": 2083,
   "builderExtraCount": 1411,
-  "builderCaseCount": 1787,
+  "builderCaseCount": 1788,
   "builderKeycapCount": 1978,
   "builderStabCount": 136,
   "builderPcbCount": 262,
   "builderPlateCount": 588,
-  "builderSoldOutCount": 4331,
+  "builderSoldOutCount": 4333,
   "builderAdmission": {
     "keyboards": {
       "total": 2683,
-      "admitted": 737,
-      "soldOutAdmitted": 1139,
+      "admitted": 739,
+      "soldOutAdmitted": 1138,
       "excluded": {
         "layout the builder can't draw": 157,
-        "no layout": 368,
+        "no layout": 367,
         "not a keyboard part": 11,
         "unsupported switch system (Topre/EC/Alps)": 115,
         "no switch type": 19,
@@ -28,8 +28,8 @@
     },
     "keycaps": {
       "total": 2960,
-      "admitted": 703,
-      "soldOutAdmitted": 1245,
+      "admitted": 702,
+      "soldOutAdmitted": 1246,
       "excluded": {
         "not a full set": 974,
         "non-ANSI layout": 37,
@@ -47,8 +47,8 @@
     },
     "switches": {
       "total": 1395,
-      "admitted": 696,
-      "soldOutAdmitted": 533,
+      "admitted": 694,
+      "soldOutAdmitted": 535,
       "excluded": {
         "no pack size": 53,
         "unsupported switch system (Topre/EC/Alps)": 3,
@@ -156,7 +156,7 @@
       "url": "https://cannonkeys.com",
       "currency": "USD",
       "status": "fresh",
-      "checkedAt": "2026-12-12T02:31:14.473Z",
+      "checkedAt": "2026-12-13T01:13:09.820Z",
       "rawProducts": 1188,
       "listings": 918
     },
@@ -166,7 +166,7 @@
       "url": "https://divinikey.com",
       "currency": "USD",
       "status": "fresh",
-      "checkedAt": "2026-12-12T02:31:15.513Z",
+      "checkedAt": "2026-12-13T01:13:11.211Z",
       "rawProducts": 1539,
       "listings": 1384
     },
@@ -176,7 +176,7 @@
       "url": "https://novelkeys.com",
       "currency": "USD",
       "status": "fresh",
-      "checkedAt": "2026-12-12T02:31:12.106Z",
+      "checkedAt": "2026-12-13T01:13:07.469Z",
       "rawProducts": 416,
       "listings": 364
     },
@@ -186,7 +186,7 @@
       "url": "https://kbdfans.com",
       "currency": "USD",
       "status": "fresh",
-      "checkedAt": "2026-12-12T02:31:14.041Z",
+      "checkedAt": "2026-12-13T01:13:09.604Z",
       "rawProducts": 455,
       "listings": 367
     },
@@ -196,7 +196,7 @@
       "url": "https://www.keychron.com",
       "currency": "USD",
       "status": "fresh",
-      "checkedAt": "2026-12-12T02:31:16.576Z",
+      "checkedAt": "2026-12-13T01:13:12.425Z",
       "rawProducts": 733,
       "listings": 656
     },
@@ -206,7 +206,7 @@
       "url": "https://keebsforall.com",
       "currency": "USD",
       "status": "fresh",
-      "checkedAt": "2026-12-12T02:31:16.088Z",
+      "checkedAt": "2026-12-13T01:13:11.105Z",
       "rawProducts": 452,
       "listings": 412
     },
@@ -216,7 +216,7 @@
       "url": "https://modedesigns.com",
       "currency": "USD",
       "status": "fresh",
-      "checkedAt": "2026-12-12T02:31:15.887Z",
+      "checkedAt": "2026-12-13T01:13:11.550Z",
       "rawProducts": 78,
       "listings": 55
     },
@@ -227,7 +227,7 @@
       "currency": "USD",
       "optional": true,
       "status": "fresh",
-      "checkedAt": "2026-12-12T02:31:38.191Z",
+      "checkedAt": "2026-12-13T01:13:32.542Z",
       "rawProducts": 5770,
       "listings": 3105
     },
@@ -238,7 +238,7 @@
       "currency": "USD",
       "optional": true,
       "status": "fresh",
-      "checkedAt": "2026-12-12T02:31:21.596Z",
+      "checkedAt": "2026-12-13T01:13:17.426Z",
       "rawProducts": 1399,
       "listings": 1281
     },
@@ -249,7 +249,7 @@
       "currency": "USD",
       "optional": true,
       "status": "fresh",
-      "checkedAt": "2026-12-12T02:31:17.153Z",
+      "checkedAt": "2026-12-13T01:13:13.085Z",
       "rawProducts": 227,
       "listings": 106
     },
@@ -260,7 +260,7 @@
       "currency": "USD",
       "optional": true,
       "status": "fresh",
-      "checkedAt": "2026-12-12T02:31:17.740Z",
+      "checkedAt": "2026-12-13T01:13:13.733Z",
       "rawProducts": 105,
       "listings": 73
     },
@@ -271,7 +271,7 @@
       "currency": "USD",
       "optional": true,
       "status": "fresh",
-      "checkedAt": "2026-12-12T02:31:18.144Z",
+      "checkedAt": "2026-12-13T01:13:14.167Z",
       "rawProducts": 34,
       "listings": 22
     },
@@ -282,7 +282,7 @@
       "currency": "USD",
       "optional": true,
       "status": "fresh",
-      "checkedAt": "2026-12-12T02:31:18.678Z",
+      "checkedAt": "2026-12-13T01:13:14.659Z",
       "rawProducts": 118,
       "listings": 99
     },
@@ -304,7 +304,7 @@
       "currency": "USD",
       "optional": true,
       "status": "fresh",
-      "checkedAt": "2026-12-12T02:31:22.279Z",
+      "checkedAt": "2026-12-13T01:13:18.100Z",
       "rawProducts": 174,
       "listings": 152
     },
@@ -326,8 +326,8 @@
       "currency": "USD",
       "optional": true,
       "status": "fresh",
-      "checkedAt": "2026-12-12T02:31:26.775Z",
-      "rawProducts": 1020,
+      "checkedAt": "2026-12-13T01:13:23.762Z",
+      "rawProducts": 1032,
       "listings": 583
     },
     {
@@ -348,7 +348,7 @@
       "currency": "USD",
       "optional": true,
       "status": "fresh",
-      "checkedAt": "2026-12-12T02:31:27.385Z",
+      "checkedAt": "2026-12-13T01:13:24.389Z",
       "rawProducts": 109,
       "listings": 84
     },
@@ -361,7 +361,7 @@
       "status": "skipped",
       "rawProducts": 0,
       "listings": 0,
-      "error": "Unexpected token '<', \"<!-- 72909\"... is not valid JSON"
+      "error": "Unexpected token '<', \"<!-- 64831\"... is not valid JSON"
     },
     {
       "id": "akko-direct",
@@ -527,5 +527,5 @@
     "parts/0119.json",
     "parts/0120.json"
   ],
-  "fingerprint": "ef99d0b97f60389f79051884c89f2bea4baeebf8e3e8c0424e2f4387aaa9681e"
+  "fingerprint": "93ab805b0425cef562704b4036825cc08f9566b9c75df0550a85a6e50a2f686e"
 }
