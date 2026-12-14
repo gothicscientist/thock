@@ -1078,6 +1078,11 @@ globalThis.SWITCHDECK_SOUND_VIDEOS={
   "title": "The Ultimate KAILH BOX BURNT ORANGE Sound Test | Tactile BOX Heavy!",
   "creator": "Click and Thock"
  },
+ "kailhboxheavyboxdarkyellow": {
+  "video": "NXJ2MxAOtaI",
+  "title": "Vortex Race 3 with Kailh BOX Heavy Dark Yellow lubed - sound test",
+  "creator": "Miko"
+ },
  "kailhboxheavyboxpaleblue": {
   "video": "pfAM8BdAJpI",
   "title": "Kailh BOX Heavy Pale Blue - Mechanical Switch Sound Test",
