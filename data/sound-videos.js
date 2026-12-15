@@ -98,6 +98,11 @@ globalThis.SWITCHDECK_SOUND_VIDEOS={
   "title": "Freebird 75 Sound Test | Blue Sky Linear Switches",
   "creator": "dutchmasterw"
  },
+ "dangkeebsdkcreameryblueberryswirl": {
+  "video": "xI7mVg8Kb_w",
+  "title": "The Best Ice Cream Flavor Doesn't Exist.... | DK Creamery Blueberry Swirl Linear Sound Test",
+  "creator": "Captain Sterling"
+ },
  "dangkeebsemogogocreamno1": {
   "video": "aMqS9lxlZPE",
   "title": "Monokei Hiro (Brass Bottom) | POM Plate | Emogogo Cream NO1 | Sound Test",
@@ -132,6 +137,11 @@ globalThis.SWITCHDECK_SOUND_VIDEOS={
   "video": "3Jtfb20QguI",
   "title": "Melon Milk Linear Switches on Mr. Suit Sound Test",
   "creator": "Cozy Kaye"
+ },
+ "dangkeebsmelonmilktactile": {
+  "video": "hGdMVgBbspY",
+  "title": "Thocky and Tasty but Come On Tecsee... | Dangkeebs Melon Milk Tactile Review!",
+  "creator": "Maker Mods"
  },
  "domikeyastronaut": {
   "video": "wJS2SHFVbE4",
