@@ -723,6 +723,11 @@ globalThis.SWITCHDECK_SOUND_VIDEOS={
   "title": "Gateron Switches Sound Test: Red, Blue, Brown, Yellow, White, Black, Green",
   "creator": "Keychron"
  },
+ "gateronred45g": {
+  "video": "CzSS7Z90OCc",
+  "title": "Gateron Ink Red V2 45g Sound Test",
+  "creator": "Mechanical Keyboards"
+ },
  "gateronsilent": {
   "video": "LaE2Z45nIvE",
   "title": "Gateron KS-9 Silent 2.0 White Switches Sound Test",
