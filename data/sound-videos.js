@@ -940,6 +940,11 @@ globalThis.SWITCHDECK_SOUND_VIDEOS={
   "title": "HMX Macchiato V2 Review: Near-Full Travel Clack Perfection",
   "creator": "shylocutus"
  },
+ "hmxmochi": {
+  "video": "Tu33JR2FsaI",
+  "title": "HMX Mochi Linear Switches | Sound Test",
+  "creator": "Divinikey"
+ },
  "hmxquantum": {
   "video": "N5gTUZnm5yw",
   "title": "+84 Classic TKL / HMX Quantum Sound Test",
