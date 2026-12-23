@@ -973,6 +973,11 @@ globalThis.SWITCHDECK_SOUND_VIDEOS={
   "video": "7CB0VBNsfXo",
   "title": "NEW HMX Saru v2 Sound Test"
  },
+ "hmxsignalyellow": {
+  "video": "UiqID20Pad4",
+  "title": "HMX Signal Yellow #soundtest #mechanicalkeyboard #customkeyboard #keyboard #typing",
+  "creator": "Groke"
+ },
  "hmxsiliworkssonja": {
   "video": "Wsy-90PqVtE",
   "title": "The Cherry MX Killer? Siliworks x HMX Sonja Linear Switch Review!",
@@ -1002,6 +1007,11 @@ globalThis.SWITCHDECK_SOUND_VIDEOS={
   "video": "DRSf9Oqihcg",
   "title": "HMX Sillyworks Hyacinth V2U Sound Test #linear #mechanicalgamingkeyboard #customkeyboard #hmx",
   "creator": "LumeKeebs"
+ },
+ "hmxsnowfall": {
+  "video": "VQnLzWZcHC0",
+  "title": "HMX Snowfall PC/FR4/CF plate Sound test #hmxsnowfall #keyboard #mechanicalkeyboard",
+  "creator": "Phan Gia Bảo"
  },
  "hmxsnowflake": {
   "video": "choiz08pSIM",
@@ -1598,6 +1608,11 @@ globalThis.SWITCHDECK_SOUND_VIDEOS={
   "video": "-vDvW6tfV2Y",
   "title": "Wingtree Camellia sound test",
   "creator": "DadTech1981"
+ },
+ "wingtreecamelliaunlubed": {
+  "video": "tv0YYEAUziA",
+  "title": "Wingtree Camellia Unlubed sound test",
+  "creator": "Afterstroke"
  },
  "wingtreegoldenapplev2": {
   "video": "s0-9QMkB1-o",
