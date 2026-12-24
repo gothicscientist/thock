@@ -1,21 +1,21 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T16:40:12.182Z",
-  "listingCount": 9676,
-  "inStockCount": 4792,
+  "generatedAt": "2026-12-24T16:32:41.752Z",
+  "listingCount": 9679,
+  "inStockCount": 4796,
   "builderSwitchCount": 2087,
   "builderExtraCount": 1414,
   "builderCaseCount": 1795,
-  "builderKeycapCount": 1970,
+  "builderKeycapCount": 1974,
   "builderStabCount": 136,
-  "builderPcbCount": 260,
+  "builderPcbCount": 259,
   "builderPlateCount": 585,
-  "builderSoldOutCount": 4332,
+  "builderSoldOutCount": 4334,
   "builderAdmission": {
     "keyboards": {
       "total": 2693,
-      "admitted": 737,
-      "soldOutAdmitted": 1146,
+      "admitted": 738,
+      "soldOutAdmitted": 1145,
       "excluded": {
         "layout the builder can't draw": 158,
         "no layout": 366,
@@ -27,8 +27,8 @@
       }
     },
     "keycaps": {
-      "total": 2955,
-      "admitted": 695,
+      "total": 2959,
+      "admitted": 699,
       "soldOutAdmitted": 1245,
       "excluded": {
         "not a full set": 977,
@@ -68,8 +68,8 @@
       }
     },
     "pcb": {
-      "total": 504,
-      "admitted": 280,
+      "total": 503,
+      "admitted": 279,
       "soldOutAdmitted": 203,
       "excluded": {
         "layout the builder can't draw": 13,
@@ -90,8 +90,8 @@
     },
     "extras": {
       "total": 993,
-      "admitted": 495,
-      "soldOutAdmitted": 429,
+      "admitted": 492,
+      "soldOutAdmitted": 432,
       "excluded": {
         "unsupported switch system (Topre/EC/Alps)": 1,
         "not a keyboard part": 20,
@@ -122,7 +122,7 @@
     },
     "pcb": {
       "label": "PCBs",
-      "count": 504
+      "count": 503
     },
     "plate": {
       "label": "Plates",
@@ -134,7 +134,7 @@
     },
     "keycaps": {
       "label": "Keycaps",
-      "count": 2955
+      "count": 2959
     },
     "stabs": {
       "label": "Stabilizers",
@@ -156,7 +156,7 @@
       "url": "https://cannonkeys.com",
       "currency": "USD",
       "status": "fresh",
-      "checkedAt": "2026-12-23T16:39:35.057Z",
+      "checkedAt": "2026-12-24T16:32:09.545Z",
       "rawProducts": 1188,
       "listings": 919
     },
@@ -166,7 +166,7 @@
       "url": "https://divinikey.com",
       "currency": "USD",
       "status": "fresh",
-      "checkedAt": "2026-12-23T16:39:37.676Z",
+      "checkedAt": "2026-12-24T16:32:12.017Z",
       "rawProducts": 1550,
       "listings": 1394
     },
@@ -176,9 +176,9 @@
       "url": "https://novelkeys.com",
       "currency": "USD",
       "status": "fresh",
-      "checkedAt": "2026-12-23T16:39:31.669Z",
-      "rawProducts": 416,
-      "listings": 364
+      "checkedAt": "2026-12-24T16:32:06.775Z",
+      "rawProducts": 418,
+      "listings": 366
     },
     {
       "id": "kbdfans",
@@ -186,7 +186,7 @@
       "url": "https://kbdfans.com",
       "currency": "USD",
       "status": "fresh",
-      "checkedAt": "2026-12-23T16:39:33.946Z",
+      "checkedAt": "2026-12-24T16:32:08.650Z",
       "rawProducts": 446,
       "listings": 360
     },
@@ -196,7 +196,7 @@
       "url": "https://www.keychron.com",
       "currency": "USD",
       "status": "fresh",
-      "checkedAt": "2026-12-23T16:39:35.548Z",
+      "checkedAt": "2026-12-24T16:32:11.215Z",
       "rawProducts": 738,
       "listings": 658
     },
@@ -206,7 +206,7 @@
       "url": "https://keebsforall.com",
       "currency": "USD",
       "status": "fresh",
-      "checkedAt": "2026-12-23T16:39:37.500Z",
+      "checkedAt": "2026-12-24T16:32:11.312Z",
       "rawProducts": 452,
       "listings": 412
     },
@@ -216,7 +216,7 @@
       "url": "https://modedesigns.com",
       "currency": "USD",
       "status": "fresh",
-      "checkedAt": "2026-12-23T16:39:35.934Z",
+      "checkedAt": "2026-12-24T16:32:11.574Z",
       "rawProducts": 78,
       "listings": 55
     },
@@ -227,7 +227,7 @@
       "currency": "USD",
       "optional": true,
       "status": "fresh",
-      "checkedAt": "2026-12-23T16:39:59.294Z",
+      "checkedAt": "2026-12-24T16:32:34.166Z",
       "rawProducts": 5779,
       "listings": 3113
     },
@@ -238,9 +238,9 @@
       "currency": "USD",
       "optional": true,
       "status": "fresh",
-      "checkedAt": "2026-12-23T16:39:43.987Z",
-      "rawProducts": 1395,
-      "listings": 1277
+      "checkedAt": "2026-12-24T16:32:16.346Z",
+      "rawProducts": 1394,
+      "listings": 1276
     },
     {
       "id": "meletrix",
@@ -249,7 +249,7 @@
       "currency": "USD",
       "optional": true,
       "status": "fresh",
-      "checkedAt": "2026-12-23T16:39:38.158Z",
+      "checkedAt": "2026-12-24T16:32:13.023Z",
       "rawProducts": 227,
       "listings": 106
     },
@@ -260,7 +260,7 @@
       "currency": "USD",
       "optional": true,
       "status": "fresh",
-      "checkedAt": "2026-12-23T16:39:38.818Z",
+      "checkedAt": "2026-12-24T16:32:13.763Z",
       "rawProducts": 105,
       "listings": 73
     },
@@ -271,7 +271,7 @@
       "currency": "USD",
       "optional": true,
       "status": "fresh",
-      "checkedAt": "2026-12-23T16:39:39.295Z",
+      "checkedAt": "2026-12-24T16:32:14.230Z",
       "rawProducts": 34,
       "listings": 22
     },
@@ -282,9 +282,9 @@
       "currency": "USD",
       "optional": true,
       "status": "fresh",
-      "checkedAt": "2026-12-23T16:39:39.834Z",
-      "rawProducts": 118,
-      "listings": 100
+      "checkedAt": "2026-12-24T16:32:14.689Z",
+      "rawProducts": 120,
+      "listings": 102
     },
     {
       "id": "kineticlabs",
@@ -304,7 +304,7 @@
       "currency": "USD",
       "optional": true,
       "status": "fresh",
-      "checkedAt": "2026-12-23T16:39:44.477Z",
+      "checkedAt": "2026-12-24T16:32:16.916Z",
       "rawProducts": 173,
       "listings": 151
     },
@@ -326,8 +326,8 @@
       "currency": "USD",
       "optional": true,
       "status": "fresh",
-      "checkedAt": "2026-12-23T16:39:51.444Z",
-      "rawProducts": 1055,
+      "checkedAt": "2026-12-24T16:32:22.528Z",
+      "rawProducts": 1059,
       "listings": 583
     },
     {
@@ -348,7 +348,7 @@
       "currency": "USD",
       "optional": true,
       "status": "fresh",
-      "checkedAt": "2026-12-23T16:39:52.033Z",
+      "checkedAt": "2026-12-24T16:32:23.129Z",
       "rawProducts": 109,
       "listings": 84
     },
@@ -361,7 +361,7 @@
       "status": "skipped",
       "rawProducts": 0,
       "listings": 0,
-      "error": "Unexpected token '<', \"<!-- 69543\"... is not valid JSON"
+      "error": "Unexpected token '<', \"<!-- 61297\"... is not valid JSON"
     },
     {
       "id": "akko-direct",
@@ -527,5 +527,5 @@
     "parts/0119.json",
     "parts/0120.json"
   ],
-  "fingerprint": "6e56d7db7e62a42e45dbaef3afc463abb10abd5d426e4fc4cb56b7f97877ee43"
+  "fingerprint": "bd3f824436860e75307e8e4b841b63f42b331c8272c554cd286be867bc2d30e9"
 }
