@@ -1476,6 +1476,11 @@ globalThis.SWITCHDECK_SOUND_VIDEOS={
   "title": "Owlab London fog v2 Linear Switches | Sound Test",
   "creator": "Divinikey"
  },
+ "owlabtihe": {
+  "video": "NKAkx2uf9d4",
+  "title": "Owlab wooting with Owlab TI HE switch Typing Sound",
+  "creator": "KeyBayTech"
+ },
  "shortcutstudiosc": {
   "video": "jgUyTuO9UGU",
   "title": "Divinikey x ModoKey Tess65 with Shortcut Studio SC Linear Switches Typing Test"
