@@ -19,6 +19,11 @@ globalThis.SWITCHDECK_SOUND_VIDEOS={
   "title": "AGS Radiant HE Switch Sound Test - Our first HE Switch!",
   "creator": "Aiglatson Studio"
  },
+ "bsunbunny": {
+  "video": "_kLbd89r-z4",
+  "title": "bsun bunny switch sound tests ! ⋆⁺₊⋆★🐰🌿 #keyboard #mechanicalkeyboard #typing #keycaps",
+  "creator": "allieafkeys"
+ },
  "chaoseraklein": {
   "video": "F6IYSWnooZE",
   "title": "EAU by CHAOSERA with Klein Blue Typing Sounds ASMR custom keyboard Mechanicalkeyboard",
@@ -1298,6 +1303,11 @@ globalThis.SWITCHDECK_SOUND_VIDEOS={
   "title": "Keygeek Full Nylon sound test on Typface Univers",
   "creator": "Nguyen Voy"
  },
+ "keygeekkuriyama": {
+  "video": "YS9HsLehi90",
+  "title": "Keygeek Kuriyama switch, cremy sound",
+  "creator": "The Keebs Store"
+ },
  "keygeekneoxkeygeekoat": {
   "video": "Uw8fUjk-eNk",
   "title": "KeyGeek x Neo OAT | Evoworks Evo80 | sound test",
@@ -1627,6 +1637,11 @@ globalThis.SWITCHDECK_SOUND_VIDEOS={
  "wingtreetorrerolight": {
   "video": "YmBFhTH2-fQ",
   "title": "Overhyped? Wingtree Torrero Light Tactile Review"
+ },
+ "wingtreewatermelon": {
+  "video": "5MK0arujQIo",
+  "title": "DO NOT EAT | Wingtree Watermelon tactile switches sound test review",
+  "creator": "The Switch Journal"
  },
  "wsbiglucky": {
   "video": "ycuF_NA6-ms",
